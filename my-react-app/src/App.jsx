@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Home from "./pages/Home";
-import Projects from "./pages/Projects";
+import home from "./pages/home";
+import projects from "./pages/projects";
 
 function App() {
   return (
