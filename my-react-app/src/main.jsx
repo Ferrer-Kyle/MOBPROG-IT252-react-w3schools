@@ -1,11 +1,10 @@
-import { createRoot } from 'react-dom/client'
+import React from "react";
+import ReactDOM from "react-dom/client";
+import App from "./App";
+import "./styles/global.css";
 
-function Car(props) {
-  return (
-    <h2>I am a {props.brand}!</h2>
-  );
-}
-
-createRoot(document.getElementById('root')).render(
-  <Car brand="Ford" />
+ReactDOM.createRoot(document.getElementById("root")).render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>
 );
