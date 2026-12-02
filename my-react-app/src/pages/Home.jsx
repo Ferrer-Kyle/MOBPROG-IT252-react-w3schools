@@ -1,8 +1,8 @@
 function Home() {
   return (
-    <div>
+    <div className="card">
       <h1>Kyle Cydney B. Ferrer</h1>
-      <p>2nd year BSIT Student</p>
+      <p>2nd yr - BSIT Student</p>
 
       <h2>About Me</h2>
       <p>
