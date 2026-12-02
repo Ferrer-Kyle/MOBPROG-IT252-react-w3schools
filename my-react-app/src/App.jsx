@@ -1,12 +1,14 @@
-App.jsx
- 
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from "./pages/Home";
+import Projects from "./pages/Projects";
+
 function App() {
   return (
-  <div className="App">
-    <h1>Hello MOBPROG IT252!</h1>
-    <h2>Happy 2026 SoCIT Fest!!!!</h2>
-    <h2>Have a good long weekend and holiday</h2>
-    <h3>Ferrer, Kyle Cydney B.</h3>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/projects" element={<Projects />} />
+      </Routes>
+    </BrowserRouter>
   );
-} export default App;
+}
