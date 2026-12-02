@@ -2,7 +2,6 @@ body {
   margin: 0;
   font-family:'Times New Roman', Times, serif;
   background-color: #0b0b3b;
-  text-align: center;
 }
 
 .container {
@@ -17,6 +16,7 @@ body {
   margin-bottom: 20px;
   border-radius: 10px;
   box-shadow: 0 2px 8px black;
+  text-align: center;
 }
 
 h1 {
