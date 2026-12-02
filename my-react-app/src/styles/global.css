@@ -1,8 +1,7 @@
 body {
   margin: 0;
   font-family:'Times New Roman', Times, serif;
-  background-color: #F3E9EF;
-  color: black;
+  background-color: #0b0b3b;
 }
 
 .container {
@@ -12,19 +11,19 @@ body {
 }
 
 .card {
-  background: #D2A7BE;
+  background: #6a7bc4;
   padding: 20px;
   margin-bottom: 20px;
   border-radius: 10px;
-  box-shadow: 0 2px 8px #A94F7A;
+  box-shadow: 0 2px 8px #c7e3f2;
 }
 
 h1 {
-  color: #4B1A7C;
+  color: #eb0095;
 }
 
 h2 {
-  color: #4C1C34;
+  color: #eb0095;
 }
 
 ul {
