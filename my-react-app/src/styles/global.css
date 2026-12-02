@@ -15,15 +15,15 @@ body {
   padding: 20px;
   margin-bottom: 20px;
   border-radius: 10px;
-  box-shadow: 0 2px 8px #c7e3f2;
+  box-shadow: 0 2px 8px black;
 }
 
 h1 {
-  color: #eb0095;
+  color: #c7e3f2;
 }
 
 h2 {
-  color: #eb0095;
+  color: #c7e3f2;
 }
 
 ul {
