@@ -8,14 +8,18 @@ function Projects() {
       <div className="projects-grid">
         <ProjectCard
           title="Personal Profile Website"
-          description="MOBPROG assignment, a react-based website showcasing my profile."
+          description="A React-based website showcasing my profile, skills, and projects."
         />
 
         <ProjectCard
-          title="Memorialis: Student Notetaking Website"
-          description="USERDES finals project, a website dedicated for taking notes."
+          title="Student Portfolio"
+          description="A portfolio highlighting my academic and technical skills."
         />
-        
+
+        <ProjectCard
+          title="SQL Database Project"
+          description="A database management project using SQL."
+        />
       </div>
     </div>
   );
