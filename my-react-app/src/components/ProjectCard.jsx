@@ -1,24 +1,14 @@
-function Projects() {
+function ProjectCard() {
   return (
-    <div className="projects-section">
-      <h2>My Projects</h2>
+    <div className="project-card">
+      <h3>Personal Profile Website</h3>
+      <p>A React-based website showcasing my profile, skills, and projects.</p>
 
-      <div className="projects-grid">
-        <ProjectCard
-          title="Personal Profile Website"
-          description="MOBPROG assignment, a react-based website showcasing my profile, skills, and projects."
-        />
+      <h3>Personal Profile Website</h3>
+      <p>A React-based website showcasing my profile, skills, and projects.</p>
 
-        <ProjectCard
-          title="Memorialis: Note Taking Website"
-          description="A portfolio highlighting my academic and technical skills."
-        />
-
-        <ProjectCard
-          title="SQL Database Project"
-          description="A database management project using SQL."
-        />
-      </div>
+      <h3>Personal Profile Website</h3>
+      <p>A React-based website showcasing my profile, skills, and projects.</p>
     </div>
   );
 }
