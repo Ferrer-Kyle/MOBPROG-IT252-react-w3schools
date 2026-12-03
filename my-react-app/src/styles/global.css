@@ -28,3 +28,18 @@ h1 {
 ul {
   padding-left: 20px;
 }
+
+.project-card {
+  background-color: white;
+  border-left: 5px solid #d4af37;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 43, 107, 0.15);
+}
+
+.project-card h3 {
+  color: #002b6b;
+  margin-top: 0;
+}
