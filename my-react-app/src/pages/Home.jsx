@@ -1,7 +1,7 @@
 function Home() {
   return (
     <div className="card">
-      <h1>Welcome to My Profile</h1>
+      <h2>Welcome to My Profile</h2>
 
       <p>
         Hello! I am Kyle Cydney B. Ferrer, a second year BSIT student at Asia Pacific College.
