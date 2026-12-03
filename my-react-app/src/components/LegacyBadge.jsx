@@ -3,8 +3,9 @@ import React, { Component } from "react";
 class LegacyBadge extends Component {
   render() {
     return (
-      <div className="badge">
-        Kyle Ferrer
+      <div className="apc-banner">
+        <h1>Ferrer, Kyle Cydney B.</h1>
+        <p>2nd year BSIT Student | Asia Pacific College (APC)</p>
       </div>
     );
   }
