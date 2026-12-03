@@ -143,3 +143,36 @@ li {
   text-align: center;
   border: 3px solid #d4af37;
 }
+
+.projects-section {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.projects-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  width: 300px;
+  background: white;
+  color: #002b6b;
+
+  padding: 20px;
+
+  border-left: 6px solid #d4af37;
+  border-radius: 10px;
+
+  box-shadow: 0 2px 6px rgba(0, 43, 107, 0.15);
+}
+
+.project-card h3 {
+  color: #002b6b;
+}
+
+.project-card p {
+  color: #002b6b;
+}
