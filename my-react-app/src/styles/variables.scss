@@ -1,15 +1,17 @@
-$primary-color: #0d6efd;
-$secondary-color: #6c757d;
-$background-color: #f8f9fa;
-$text-color: #212529;
-$accent-color: #20c997;
+$apc-blue: #002b6b;
+$apc-gold: #d4af37;
+$apc-white: #ffffff;
+$apc-light: #f8f8f8;
+$mobile-breakpoint: 768px;
 
-$font-family: Arial, sans-serif;
-$heading-size: 2rem;
-$body-size: 1rem;
-
-$spacing-sm: 8px;
-$spacing-md: 16px;
-$spacing-lg: 24px;
-
-$border-radius: 8px;
+.apc-banner {
+  background-color: $apc-blue;
+  color: $apc-gold;
+  text-align: center;
+  padding: 2rem;
+  border-top: 4px solid $apc-gold;
+  border-bottom: 4px solid $apc-gold;
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
