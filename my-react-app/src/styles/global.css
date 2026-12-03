@@ -22,6 +22,11 @@ body {
   text-align: center;
 }
 
+.card h1 {
+  color: #ffffff;
+  font-size: 2rem;
+}
+
 .apc-banner h1 {
   color: #d4af37;
 }
