@@ -12,6 +12,17 @@ body {
   text-align: center;
 }
 
+.home-grid {
+  display: flex;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+.home-grid .card {
+  flex: 1;
+}
+
 .card {
   background: #ffffff;
   color: #002b6b;
