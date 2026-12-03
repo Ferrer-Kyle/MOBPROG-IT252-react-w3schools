@@ -1,7 +1,10 @@
+import ProjectCard from "../components/ProjectCard";
+
 function Projects() {
   return (
     <div>
-      <h1>Projects Page</h1>
+      <h2>My Projects</h2>
+      <ProjectCard />
     </div>
   );
 }
