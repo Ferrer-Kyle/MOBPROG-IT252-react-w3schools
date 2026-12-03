@@ -10,7 +10,7 @@ function Home() {
         
         <p>
           Aside from coding, I like reading and drawing. It's better to read one book and understand it truly rather than reading a hundred books and understanding it superficially.
-          <br><b>Currently Reading</b>: Notes From Underground - Fyodor Dostoevsky</br>
+          <br>Currently Reading: Notes From Underground - Fyodor Dostoevsky</br>
         </p>
       </div>
 
