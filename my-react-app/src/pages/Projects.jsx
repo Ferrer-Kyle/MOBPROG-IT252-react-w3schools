@@ -8,7 +8,7 @@ function Projects() {
       <div className="projects-grid">
         <ProjectCard
           title="Personal Profile Website"
-          description="A React-based website showcasing my profile, skills, and projects."
+          description="MOBPROG assignment, a react-based website showcasing my profile, skills, and projects."
         />
 
         <ProjectCard
