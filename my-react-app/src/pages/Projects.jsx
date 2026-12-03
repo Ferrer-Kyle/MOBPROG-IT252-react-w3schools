@@ -8,17 +8,17 @@ function Projects() {
       <div className="projects-grid">
         <ProjectCard
           title="Personal Profile Website"
-          description="A React-based website showcasing my profile, skills, and educational background."
+          description="MOBPROG assignment, a react-based website showcasing my profile and projects."
         />
 
         <ProjectCard
-          title="APC Student Portfolio"
-          description="A portfolio project featuring an APC-inspired design using React and CSS."
+          title="Memorialis: Note Taking Website"
+          description="USERDES finals, a website made from HTML in figma about the importance of taking notes."
         />
 
         <ProjectCard
-          title="SQL Database Project"
-          description="A database management project involving tables, queries, and relationships using SQL."
+          title="Personal Blog Website"
+          description="WEBPROG assignment, a website made from HTML and CSS for displaying my thoughts on history."
         />
       </div>
     </div>
