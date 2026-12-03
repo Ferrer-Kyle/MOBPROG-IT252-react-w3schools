@@ -5,7 +5,7 @@ class LegacyBadge extends Component {
     return (
       <div className="apc-banner">
         <h1>Ferrer, Kyle Cydney B.</h1>
-        <p>2nd year BSIT Student | Asia Pacific College (APC)</p>
+        <p>19 y.o | 2nd year BSIT Student | Asia Pacific College (APC) | kbferrer@student.apc.edu.ph</p>
       </div>
     );
   }
